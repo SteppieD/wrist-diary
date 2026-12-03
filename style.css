@@ -9,3 +9,5 @@ h1{font:400 52px/1 Gloock,serif;margin:0 0 6px}h2{font:400 26px/1.2 Gloock,serif
 a{color:var(--ox)}nav a{margin-right:18px}
 table{width:100%;border-collapse:collapse;font-family:'IBM Plex Mono',monospace;font-size:14px}td{border-bottom:1px solid var(--rule);padding:8px 4px}
 td:last-child{text-align:right}
+.soon{display:inline-block;margin:14px 18px 14px 0;padding:6px 12px;border:1px solid var(--ink);font-size:13px}
+.shots{display:flex;gap:12px}.shots img{flex:1 1 0;min-width:0;width:33%;height:auto;border:1px solid var(--rule)}
