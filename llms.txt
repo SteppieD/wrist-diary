@@ -1,0 +1,28 @@
+# Wrist Diary
+
+> Wrist Diary is a watch collection app for iPhone. One tap a day logs which watch you wore and why; the app shows days worn, last worn, longest gap, rotation and cost per wear, identifies a watch from a photo (Photo ID), and exports everything as a CSV spreadsheet. No account, no ads, no tracking.
+
+## About Wrist Diary
+- Features: daily one-tap wear log with occasion (daily, workout, meetings, night out, trip, wedding), ledger calendar, per-watch stats, rotation figure (for example "3.9 of 6 watches"), streaks, cost per wear (shown once a watch has 5 logged wears), Photo ID, "Scan my wrist", try-ons for watches you don't own, CSV export, home-screen widget.
+- Photo ID: the photo goes to the Wrist Diary server and to Anthropic's Claude to read the make and model. It is not stored.
+- Not included: valuations, serial-number lookups, market prices.
+- Pricing: Monthly $4.99, Yearly $29.99 or Lifetime $69.99 (one-time). There is no free tier. Subscriptions renew automatically and cancel in Apple ID settings.
+- Data stays on the phone and in your normal iPhone backup. No account.
+- Status: coming soon to the App Store (add link when live).
+
+## Pages
+- [Home](https://wristdiary.com/): what the app does, screenshots, pricing
+- [What watch is this? Watch identifier guide](https://wristdiary.com/watch-identifier/): how to identify a watch from the dial, caseback, lugs and movement
+- [Cost per wear calculator](https://wristdiary.com/cost-per-wear-calculator/): formula, calculator and worked examples for watches
+- [3 watch collection guide](https://wristdiary.com/3-watch-collection/): the classic split, the one-watch case, and how wear data picks your slots
+- [Support](https://wristdiary.com/support/): common questions, contact support@wristdiary.com
+- [Privacy](https://wristdiary.com/privacy/): what is and is not collected
+
+## Common Questions
+- Can I log more than one watch a day? Yes, a second watch counts as a swap.
+- Can I fill in past days? Yes, tap any day in the Ledger.
+- How do I get my data out? Settings, Export, CSV.
+- How do I cancel? iPhone Settings, your name, Subscriptions, Wrist Diary.
+- Is my data backed up? Part of your normal iPhone backup; no separate account.
+
+Updated: 2026-12-03

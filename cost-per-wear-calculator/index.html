@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cost Per Wear Calculator for Watches, With Examples</title><meta name="description" content="Cost per wear calculator for watches: divide price by wears. Try your numbers, see worked examples, and let Wrist Diary track the wears for you.">
+<link rel="canonical" href="https://wristdiary.com/cost-per-wear-calculator/">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Wrist Diary"><meta property="og:title" content="Cost Per Wear Calculator for Watches, With Examples"><meta property="og:description" content="Cost per wear calculator for watches: divide price by wears. Try your numbers, see worked examples, and let Wrist Diary track the wears for you."><meta property="og:url" content="https://wristdiary.com/cost-per-wear-calculator/"><meta property="og:image" content="https://wristdiary.com/og/cost-per-wear-calculator.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Cost Per Wear Calculator for Watches, With Examples"><meta name="twitter:description" content="Cost per wear calculator for watches: divide price by wears. Try your numbers, see worked examples, and let Wrist Diary track the wears for you."><meta name="twitter:image" content="https://wristdiary.com/og/cost-per-wear-calculator.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Wrist Diary", "item": "https://wristdiary.com/"}, {"@type": "ListItem", "position": 2, "name": "Cost Per Wear Calculator", "item": "https://wristdiary.com/cost-per-wear-calculator/"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is cost per wear?", "acceptedAnswer": {"@type": "Answer", "text": "Cost per wear is what a watch cost divided by the number of times you have worn it. Each extra wear lowers the number."}}, {"@type": "Question", "name": "How do you calculate cost per wear?", "acceptedAnswer": {"@type": "Answer", "text": "Divide the price you paid by the number of wears. A $450 watch worn 100 times comes to $4.50 a wear."}}, {"@type": "Question", "name": "Is cost per wear a real way to judge a watch?", "acceptedAnswer": {"@type": "Answer", "text": "It is a useful nudge and a fair joke. It ignores servicing, strap changes and resale value, so use it to compare how much you wear your watches, not as accounting."}}, {"@type": "Question", "name": "When does Wrist Diary show cost per wear?", "acceptedAnswer": {"@type": "Answer", "text": "Once a watch has 5 logged wears. It uses the price you entered for that watch and the wears in your log."}}, {"@type": "Question", "name": "Does Wrist Diary track what my watch is worth?", "acceptedAnswer": {"@type": "Answer", "text": "No. Wrist Diary uses the price you enter. It does not do valuations, serial-number lookups or market prices."}}, {"@type": "Question", "name": "What does the calculator do without JavaScript?", "acceptedAnswer": {"@type": "Answer", "text": "Nothing on the page updates, but the formula still works by hand: price divided by wears."}}]}</script>
+<link rel="stylesheet" href="../style.css"><style>.lead{font-size:21px;line-height:1.45;margin:14px 0 6px}main li{margin:4px 0}.guide th{font:600 13px 'IBM Plex Mono',monospace;text-align:left;border-bottom:2px solid var(--ink);padding:8px 4px}.guide td{text-align:left;vertical-align:top}.guide td:last-child{text-align:left}a.soon{text-decoration:none;color:var(--ink)}.calc{border:1px solid var(--rule);padding:16px;margin:16px 0}.calc label{display:block;font:600 13px 'IBM Plex Mono',monospace;text-transform:uppercase;letter-spacing:.04em;margin:10px 0 4px}.calc input{font:18px 'IBM Plex Mono',monospace;width:100%;padding:8px;border:1px solid var(--ink);background:var(--paper);color:var(--ink)}.calc output{display:block;margin-top:14px;font:400 26px/1.2 Gloock,serif}</style></head><body><main class="guide">
+<p class="mono"><a href="../">Wrist Diary</a> · Guide</p>
+<h1>Cost per wear calculator for watches</h1>
+<p class="lead">Cost per wear is price divided by the number of times you wore the watch. A $450 diver worn 100 times costs $4.50 a wear. Enter your own numbers below, or let Wrist Diary count the wears.</p>
+<h2>Cost per wear formula</h2>
+<p><b>Cost per wear = price paid ÷ number of wears.</b> Price is what you actually paid. A wear is one day on the wrist. Keep both numbers honest and the answer is too.</p>
+<h2>Cost per wear calculator</h2>
+<div class="calc">
+<label for="price">Price paid ($)</label>
+<input id="price" type="number" min="0" step="any" inputmode="decimal" placeholder="450">
+<label for="wears">Number of wears</label>
+<input id="wears" type="number" min="1" step="1" inputmode="numeric" placeholder="100">
+<output id="out" for="price wears" aria-live="polite">Enter a price and a wear count. The formula is price divided by wears.</output>
+</div>
+<noscript><p>The calculator needs JavaScript. Without it, use the formula: price divided by wears.</p></noscript>
+<script>
+(function(){
+var p=document.getElementById('price'),w=document.getElementById('wears'),o=document.getElementById('out');
+if(!p||!w||!o)return;
+function go(){
+var a=parseFloat(p.value),b=parseFloat(w.value);
+if(!(a>=0)||!(b>=1)){o.textContent='Enter a price and a wear count. The formula is price divided by wears.';return;}
+o.textContent='$'+(a/b).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2})+' per wear';
+}
+p.addEventListener('input',go);w.addEventListener('input',go);
+})();
+</script>
+<h2>Cost per wear for watches: worked examples</h2>
+<p>Three watches, one formula, plain division.</p>
+<table>
+<tr><th>Watch</th><th>Wears</th><th>Cost per wear</th></tr>
+<tr><td>$450 diver</td><td>30</td><td>$15.00</td></tr>
+<tr><td>$450 diver</td><td>100</td><td>$4.50</td></tr>
+<tr><td>$450 diver</td><td>300</td><td>$1.50</td></tr>
+<tr><td>$4,500 sports watch</td><td>30</td><td>$150.00</td></tr>
+<tr><td>$4,500 sports watch</td><td>100</td><td>$45.00</td></tr>
+<tr><td>$4,500 sports watch</td><td>300</td><td>$15.00</td></tr>
+<tr><td>$8,000 dress watch</td><td>10</td><td>$800.00</td></tr>
+<tr><td>$8,000 dress watch</td><td>50</td><td>$160.00</td></tr>
+<tr><td>$8,000 dress watch</td><td>150</td><td>$53.33</td></tr>
+</table>
+<p>The diver gets cheap fast. The sports watch needs a year of regular wear to look reasonable. The dress watch, worn a handful of times a year, stays expensive however good it is.</p>
+<h3>How many wears to reach $5 a wear</h3>
+<p>Flip the formula: wears needed = price ÷ target. At $5 a wear, the $450 diver needs 90 wears, the $4,500 sports watch needs 900 and the $8,000 dress watch needs 1,600.</p>
+<h2>Price per wear: the collector's running joke</h2>
+<p>Every collector has used this number to justify the next purchase. "It only costs $3 a wear" holds only if you wear the watch that much. The formula rewards the watch you reach for and punishes the one in the box. It will not say whether a watch is worth buying. It will say which of yours is not pulling its weight.</p>
+<h2>What counts as a wear, and what the number leaves out</h2>
+<p>Decide your rule once and stick to it. The usual rule is one wear per day the watch spent on your wrist, however short. Wearing two watches in one day, a swap, is a judgment call. Count it for the one that had the day and not for both, or the numbers flatter you.</p>
+<p>The formula also leaves things out. Servicing, new straps, insurance and resale value are not in it. A $450 diver that needs a $150 service has really cost $600, so add what you spent after the purchase if you want the honest figure. Equally, a watch you could resell for a good part of its price costs less than the sticker says. Neither tweak changes the main point: more wears, lower number.</p>
+<h2>Reading your cost per wear number</h2>
+<ul>
+<li>Under a few dollars a wear: the watch earns its place, whatever it cost.</li>
+<li>Around ten dollars and falling: it is on the right path, so keep wearing it.</li>
+<li>Over fifty and flat: the watch is mostly in the box. Wear it, or ask why you own it.</li>
+</ul>
+<p>Those bands are rules of thumb, not data. A sentimental watch worn twice a year can still be the right one.</p>
+<h2>Cost per wear in Wrist Diary</h2>
+<p>The weak point of any calculator is the second number. People tend to overestimate how often they wear a watch. Wrist Diary counts it. One tap a day logs the watch, plus why: daily, workout, meetings, night out, trip, wedding. Once a watch has 5 logged wears, the app shows its cost per wear from the price you entered, and it updates every day.</p>
+<p>The same log shows days worn, last worn, longest gap and longest in the box. It also gives a rotation figure such as "3.9 of 6 watches", which means your wear is spread like 3.9 watches worn equally. If you are weighing a new purchase, read <a href="../3-watch-collection/">the 3 watch collection guide</a> first. If you found an unknown watch instead, see <a href="../watch-identifier/">what watch is this</a>.</p>
+<p>Wrist Diary costs $4.99 a month, $29.99 a year or $69.99 once for lifetime. There is no free tier. Data stays on the phone and there is no account. CSV export and a home-screen widget are included.</p>
+<!-- APP STORE LINK: fill at launch -->
+<a class="soon mono" href="#app-store">Coming soon to the App Store</a>
+<p>Back to the <a href="../">watch collection app</a>.</p>
+<h2>Frequently asked questions</h2>
+<h3>What is cost per wear?</h3>
+<p>Cost per wear is what a watch cost divided by the number of times you have worn it. Each extra wear lowers the number.</p>
+<h3>How do you calculate cost per wear?</h3>
+<p>Divide the price you paid by the number of wears. A $450 watch worn 100 times comes to $4.50 a wear.</p>
+<h3>Is cost per wear a real way to judge a watch?</h3>
+<p>It is a useful nudge and a fair joke. It ignores servicing, strap changes and resale value, so use it to compare how much you wear your watches, not as accounting.</p>
+<h3>When does Wrist Diary show cost per wear?</h3>
+<p>Once a watch has 5 logged wears. It uses the price you entered for that watch and the wears in your log.</p>
+<h3>Does Wrist Diary track what my watch is worth?</h3>
+<p>No. Wrist Diary uses the price you enter. It does not do valuations, serial-number lookups or market prices.</p>
+<h3>What does the calculator do without JavaScript?</h3>
+<p>Nothing on the page updates, but the formula still works by hand: price divided by wears.</p>
+<hr class="rule"><nav class="mono"><a href="../">Home</a><a href="../privacy/">Privacy</a><a href="../support/">Support</a><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms</a><a href="https://www.facebook.com/profile.php?id=61596971375931">Facebook</a></nav>
+</main></body></html>
