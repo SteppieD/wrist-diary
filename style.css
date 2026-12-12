@@ -11,3 +11,5 @@ table{width:100%;border-collapse:collapse;font-family:'IBM Plex Mono',monospace;
 td:last-child{text-align:right}
 .soon{display:inline-block;margin:14px 18px 14px 0;padding:6px 12px;border:1px solid var(--ink);font-size:13px}
 .shots{display:flex;gap:12px}.shots img{flex:1 1 0;min-width:0;width:33%;height:auto;border:1px solid var(--rule)}
+
+.appstore{display:inline-block;margin:14px 18px 14px 0;line-height:0}.appstore img{display:block;height:40px;width:auto}

@@ -8,7 +8,7 @@
 - Not included: valuations, serial-number lookups, market prices.
 - Pricing: Monthly $4.99, Yearly $29.99 or Lifetime $69.99 (one-time). There is no free tier. Subscriptions renew automatically and cancel in Apple ID settings.
 - Data stays on the phone and in your normal iPhone backup. No account.
-- Status: coming soon to the App Store (add link when live).
+- Status: live on the App Store: https://apps.apple.com/app/id6841226889
 
 ## Pages
 - [Home](https://wristdiary.com/): what the app does, screenshots, pricing
